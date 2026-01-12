@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Node / Angular
+node_modules/
+dist/
+
+# Docker
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# OS
+Thumbs.db
+.DS_Store
